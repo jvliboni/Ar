@@ -1,13 +1,3 @@
-# Unity generated
-Builds/
-Temp/
-Library/
-obj/
-# Visual Studio / MonoDevelop generated
-*.csproj
-*.unityproj
-*.sln
-*.suo
-*.userprefs
-# OS generated
-.DS_Store
+# Ignore a pasta do ambiente virtual do Python
+venv/
+__pycache__/

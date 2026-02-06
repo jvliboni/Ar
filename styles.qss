@@ -1,0 +1,99 @@
+/* styles.qss - Folha de Estilos para o Analisador Topográfico */
+
+/* Cores Principais */
+:root {
+    --azul-baleia: #232967;
+    --verde-hospital: #bbe8e5;
+    --branco: #FFFFFF;
+    --cinza-claro: #f0f0f0;
+    --cinza-texto: #333333;
+    --cinza-borda: #c0c0c0;
+    --vermelho-aviso: #c0392b;
+}
+
+/* Estilo Geral da Janela */
+QMainWindow {
+    background-color: var(--cinza-claro);
+}
+
+/* Caixas de Grupo (QGroupBox) */
+QGroupBox {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--azul-baleia);
+    border: 1px solid var(--cinza-borda);
+    border-radius: 8px;
+    margin-top: 10px;
+    background-color: var(--branco);
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    padding: 0 10px;
+}
+
+/* Botões (QPushButton) */
+QPushButton {
+    background-color: var(--azul-baleia);
+    color: var(--branco);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #3b448b; /* Um tom mais claro do azul */
+}
+
+QPushButton:pressed {
+    background-color: #1a1f4b; /* Um tom mais escuro */
+}
+
+QPushButton:disabled {
+    background-color: #a0a0a0;
+    color: #e0e0e0;
+}
+
+/* Botão de Reset (com estilo customizado) */
+QPushButton#btn_reset {
+    background-color: #e74c3c; /* Vermelho mais suave */
+}
+QPushButton#btn_reset:hover {
+    background-color: #c0392b;
+}
+
+/* ComboBox (QComboBox) */
+QComboBox {
+    padding: 8px;
+    border: 1px solid var(--cinza-borda);
+    border-radius: 5px;
+    background-color: var(--branco);
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+/* Área de Texto (QTextEdit) */
+QTextEdit {
+    border: 1px solid var(--cinza-borda);
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    color: var(--cinza-texto);
+    font-family: Consolas, monospace;
+}
+
+/* Label para Instruções (QLabel) - um seletor para o novo widget */
+QLabel#instruction_label {
+    font-size: 14px;
+    color: var(--cinza-texto);
+    padding: 10px;
+    background-color: var(--verde-hospital);
+    border-radius: 5px;
+    border: 1px solid #a0d8d5;
+    qproperty-alignment: 'AlignCenter';
+    min-height: 40px;
+}
